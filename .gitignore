@@ -1,0 +1,39 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Базы данных (если бы были)
+*.db
+*.sqlite
+*.sqlite3
+
+# Файлы с секретами
+.env
+*.env
+
+# Логи
+*.log
+
+# Alembic (если не нужен)
+alembic/
+
+# IDE
+.vscode/
+.idea/
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.bak
